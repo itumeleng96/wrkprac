@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-YouTube Content Optimizer
+YoutubeIQ — YouTube Content Optimizer
 Powered by Claude AI — helps you craft SEO-optimized titles, descriptions, tags, and more.
 """
 
@@ -281,7 +281,7 @@ def run_quick_titles(topic: str, niche: str):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="YouTube Content Optimizer — powered by Claude AI",
+        description="YoutubeIQ — YouTube Content Optimizer powered by Claude AI",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
